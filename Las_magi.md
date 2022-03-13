@@ -1,1 +1,0 @@
-Las_magi descr
