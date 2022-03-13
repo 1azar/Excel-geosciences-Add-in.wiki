@@ -1,4 +1,5 @@
 # My menu
+[[_TOC_]]
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
