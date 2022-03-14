@@ -34,3 +34,12 @@ Returns all mnemonics being contained in LAS file.
 
 #### Arguments:
 * ```path``` - path to LAS file (example: ```C:/My_Las/well_12.las``` or ```well_12.las``` if the WorkBook and LAS file are in the same directory)
+
+## ```context_las_curves_matrix(path)```
+#### Description:
+Inserts a table on sheet containing only ~A section of LAS file.
+
+![demonstration of context_las_curves_matrix function](https://github.com/1azar/Excel-geosciences-Add-in/blob/main/wiki_files/las%20magi/demo%20of%20context_las_curves_matrix.gif)
+
+#### Arguments:
+* ```path``` - path to LAS file (example: ```C:/My_Las/well_12.las``` or ```well_12.las``` if the WorkBook and LAS file are in the same directory)
