@@ -19,12 +19,18 @@ Add-in functions can be used like normal functions, but called formulas will alw
 
 ## ```context_las_section_ordered(path)```
 #### Description:
-Inserts data from all sections of the LAS file except ```~A```
+Inserts data from all sections of the LAS file except ```~A```.
 
 ![demonstration of context_las_section_ordered function](https://github.com/1azar/Excel-geosciences-Add-in/blob/main/wiki_files/las%20magi/demo%20of%20context_las_section_ordered.gif)
 
 #### Arguments:
+* ```path``` - path to LAS file (example: ```C:/My_Las/well_12.las``` or ```well_12.las``` if the WorkBook and LAS file are in the same directory).
+
+## ```context_las_curves(path)```
+#### Description:
+Returns all mnemonics being contained in LAS file.
+
+![demonstration of context_las_curves function](https://github.com/1azar/Excel-geosciences-Add-in/blob/main/wiki_files/las%20magi/demo%20of%20context_las_curves.gif)
+
+#### Arguments:
 * ```path``` - path to LAS file (example: ```C:/My_Las/well_12.las``` or ```well_12.las``` if the WorkBook and LAS file are in the same directory)
-
-
-## second func 
