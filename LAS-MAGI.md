@@ -43,3 +43,13 @@ Inserts a table on sheet containing only ~A section of LAS file.
 
 #### Arguments:
 * ```path``` - path to LAS file (example: ```C:/My_Las/well_12.las``` or ```well_12.las``` if the WorkBook and LAS file are in the same directory)
+
+## ```context_las_curves_by_name(path, mnemonic)```
+#### Description:
+Inserts a column containing curve data for corresponding mnemonic in LAS file.
+
+![demonstration of context_las_curves_by_name function](https://github.com/1azar/Excel-geosciences-Add-in/blob/main/wiki_files/las%20magi/demo%20of%20context_las_curves_by_name.gif)
+
+#### Arguments:
+* ```path``` - path to LAS file (example: ```C:/My_Las/well_12.las``` or ```well_12.las``` if the WorkBook and LAS file are in the same directory)
+* ```mnemonic``` - mnemonic of the corresponding curve (example: ```IL.mSm/m``` or ```IL```)
