@@ -1,0 +1,2 @@
+### About ***las-magi*** add-in
+***las-magi*** add-in is designed to work with Las files. Contains basic functions that provide export and import of data, and also allows you to perform various calculations
