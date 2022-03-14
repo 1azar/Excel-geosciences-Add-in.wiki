@@ -1,5 +1,3 @@
-### Welcome to ***Excel-geosciences-Add-in*** wiki!
-
 ### About ***Excel-geosciences-Add-in***
 ***Excel-geosciences-Add-in*** is a library of Excel add-ins that make working with geological data easier. 
 Add-шns can be installed individually or in batches. 
